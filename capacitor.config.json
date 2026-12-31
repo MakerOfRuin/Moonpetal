@@ -1,0 +1,7 @@
+{
+  "appId": "app.moonpetal.companion",
+  "appName": "Moonpetal",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {"allowMixedContent": false}
+}
